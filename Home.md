@@ -4,3 +4,6 @@
 ## The folder learn is where a practice of a notion can be found.
   ### fork.c: Testing how fork() can be used.
   ### ptr.c: Simple pointer to an integer
+  ### strpcy1.c: simple strcpy that copy a determined string.
+  ### strcpy2.c: a strcpy that copy each character of a string.
+

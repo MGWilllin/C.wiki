@@ -1,4 +1,3 @@
-C
 # Some code for C
 ## The folder Project is where big Java app can be found.
 

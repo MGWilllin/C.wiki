@@ -6,4 +6,5 @@
   ### ptr.c: Simple pointer to an integer
   ### strpcy1.c: simple strcpy that copy a determined string.
   ### strcpy2.c: a strcpy that copy each character of a string.
+  ### strcpy3.c: copy each character by using dereferencing (*destination = *source)
 

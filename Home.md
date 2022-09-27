@@ -9,4 +9,4 @@
   ### strcpy3.c: copy each character by using dereferencing (*destination = *source)
   ### pipe.c: An example of how pipping can be configured.
   ### redirect.c: Example of how redirection can be configured.
-
+  ### wait.c: Example of how we can implement a `waitpid `so that the parent waits for the child to terminate.
